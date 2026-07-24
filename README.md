@@ -1,5 +1,10 @@
 # Resume Screening System API
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.116-green)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-success)
+![Beanie](https://img.shields.io/badge/ODM-Beanie-orange)
+
 A RESTful Resume Screening System built with **FastAPI**, **MongoDB Atlas**, and **Beanie ODM**. This project enables recruiters to manage candidates, create job postings, and automatically evaluate job applications by matching candidate skills against job requirements.
 
 ## 🚀 Features
